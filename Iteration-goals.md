@@ -8,3 +8,6 @@ The iteration plans are structured in this way:
 
 ### Week 33-34 
 * [Iteration Plan](https://github.com/stisol/particles/issues/6)
+
+### Week 34-35
+* [Iteration Plan](https://github.com/stisol/particles/issues/10)
