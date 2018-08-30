@@ -7,7 +7,10 @@ The iteration plans are structured in this way:
 * Deferred - Once the iteration cycle is over will we add the deferred tasks to this list
 
 ### Week 33-34 
-* [Iteration Plan](https://github.com/stisol/particles/issues/6)
+* [Iteration Plan](https://github.com/TheTriumvirate/particles/issues/6)
 
 ### Week 34-35
-* [Iteration Plan](https://github.com/stisol/particles/issues/10)
+* [Iteration Plan](https://github.com/TheTriumvirate/particles/issues/10)
+
+### Week 35-36
+* [Iteration Plan](https://github.com/TheTriumvirate/particles/issues/16)
